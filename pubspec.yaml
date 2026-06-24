@@ -1,0 +1,30 @@
+name: ace_of_diamond_app
+description: "Aplicación sobre el anime Ace of Diamond para la asignatura de Desarrollo Móvil."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  carousel_slider: ^5.0.0
+  video_player: ^2.9.0
+  chewie: 1.8.4          # Versión fija compatible con tu entorno de Flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Declaración estricta de las carpetas de recursos
+  assets:
+    - assets/images/
+    - assets/videos/
