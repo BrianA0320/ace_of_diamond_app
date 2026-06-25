@@ -14,7 +14,7 @@ dependencies:
   cupertino_icons: ^1.0.6
   carousel_slider: ^5.0.0
   video_player: ^2.9.0
-  chewie: 1.8.4          # Versión fija compatible con tu entorno de Flutter
+  chewie: 1.8.4
 
 dev_dependencies:
   flutter_test:
@@ -24,7 +24,6 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
-  # Declaración estricta de las carpetas de recursos
   assets:
     - assets/images/
     - assets/videos/
